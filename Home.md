@@ -8,3 +8,5 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 
 ######[What is UMI-Reducer?] (https://github.com/svandriesche/UMI-Reducer/wiki/What-is-the-UMI-reducer)
 ######[second topic] (https://github.com/svandriesche/UMI-Reducer/wiki/second-topic)
+######[third topic] (https://github.com/svandriesche/UMI-Reducer/wiki/second-topic)
+######[second topic] (https://github.com/svandriesche/UMI-Reducer/wiki/second-topic)
