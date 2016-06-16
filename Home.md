@@ -1,6 +1,6 @@
 Welcome to the UMI-Reducer wiki!
 
-#ROP Tutorial
+# UMI-Reducer Tutorial
 
 This tutorial focuses on performing a comprehensive analysis 
 
