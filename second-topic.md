@@ -13,5 +13,5 @@ python ~/<path to tool directory>/extractTag.py
 ~/<path to sequencing file>/sequencing_file.fastq.gz
 ~/<path to output>/splitFastq/
 ```
-where ```<path to...>``` indicates the user's directory paths (for new users, note that ```~/``` indicates ones home directory) and ```splitFastq``` is a directory that will be created by the tool to house the output files.
+where ```<path to...>``` indicates the user's directory paths (for new users, note that ```~/``` indicates one's home directory) and ```splitFastq``` is a directory that will be created by the tool to house the output files.
 
