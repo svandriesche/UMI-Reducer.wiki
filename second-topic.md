@@ -1,6 +1,6 @@
 The tool extractTag.py does several things. First, it splits pooled reads according to barcode into separate samples. In this step, the barcode and unique molecular identifier (UMI) sequence is stored in the first line of the fastq format as follows:
 ```
-UMI_barcode
+>UMI_barcode
 tag sequence
 -
 quality score
