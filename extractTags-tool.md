@@ -19,5 +19,5 @@ Next, separate the split fastq files that correspond to barcodes actually used i
 ```
 mv *ATCG.fastq *GATC.fastq ~/<path to new directory>/
 ```
-(note this is an example for two files named sequencing_file_ATCG.fastq and sequencing_file_GATC.fastq)
+(note this is an example for two files named sequencing_file_ATCG.fastq and sequencing_file_GATC.fastq. for new users, also note that we did not have to specify the filepaths for the fastq files because we executed the mv (move) command from within the directory containing the files)
 
