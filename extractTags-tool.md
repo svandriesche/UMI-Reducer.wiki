@@ -16,6 +16,8 @@ python ~/<path to tool directory>/extractTag.py
 where ```<path to...>``` indicates the user's directory paths (for new users, note that ```~/``` indicates one's home directory) and ```splitFastq``` is a directory that will be created by the tool to house the output files. After running this tool, the directory splitFastq will contain multiple files named as ```sequencing_file_barcode.fastq``` where ```sequencing_file``` is the name given to the original sequencing file and ```barcode``` is the 4 letter barcode associated with the reads in a given file. Note that this tool outputs all possible barcode combinations, whether or not they were actually used in the experiment. This allows the user to estimate the rate of conversion of an expected barcode (one used in the experiment) to an unexpected barcode (one not used in the experiment) due to error in reverse transcription, PCR, and/or sequencing. This rate should be quite low.
 
 Next, separate the split fastq files that correspond to barcodes actually used in the experiment (ie the ones we want to keep) into a separate directory. First, sort the fastq files according to size using ```ls -lS```. This should bring the desired files to the top. Next, create a directory to house these files (ideally, outside of the splitFastq directory). Finally, from within the splitFastq directory, move the files as follows:
-```mv *ATCG.fastq *GATC.fastq ~/<path to new directory>/```
+```
+mv *ATCG.fastq *GATC.fastq ~/<path to new directory>/
+```
 (note this is an example for two files named sequencing_file_ATCG.fastq and sequencing_file_GATC.fastq)
 
