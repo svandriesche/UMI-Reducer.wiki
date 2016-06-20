@@ -13,5 +13,5 @@ python ~/<path to tool directory>/extractTag.py
 ~/<path to sequencing file>/sequencing_file.fastq.gz
 ~/<path to output>/splitFastq/
 ```
-where ```<path to...>``` indicates the user's directory paths (for new users, note that ```~/``` indicates one's home directory) and ```splitFastq``` is a directory that will be created by the tool to house the output files.
+where ```<path to...>``` indicates the user's directory paths (for new users, note that ```~/``` indicates one's home directory) and ```splitFastq``` is a directory that will be created by the tool to house the output files. After running this tool, the directory splitFastq will contain multiple files named as ```sequencing_file_barcode.fastq``` where ```sequencing_file``` is the name given to the original sequencing file and ```barcode``` is the 4 letter barcode associated with the reads in a given file. Note that this tool outputs all possible barcode combinations, whether or not they were actually used in the experiment. This allows the user to estimate the rate of conversion of an expected barcode (one used in the experiment) to an unexpected barcode (one not used in the experiment) due to error in reverse transcription, PCR, and/or sequencing. This rate should be quite low.
 
