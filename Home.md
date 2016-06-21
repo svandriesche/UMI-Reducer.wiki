@@ -8,5 +8,5 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 
 ######[What is UMI-Reducer?] (https://github.com/svandriesche/UMI-Reducer/wiki/What-is-the-UMI-reducer)
 ######[extractTags tool] (https://github.com/svandriesche/UMI-Reducer/wiki/extractTags-tool)
-######[third topic] (https://github.com/svandriesche/UMI-Reducer/wiki/third-topic)
+######[mapping] (https://github.com/svandriesche/UMI-Reducer/wiki/mapping)
 
