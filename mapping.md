@@ -1,4 +1,4 @@
-Next, tags from each file will be mapped to the mouse genome using Tophat as follows:
+Next, tags from each file will be mapped to the mouse genome using Tophat as follows below. Note that reads that map to more than one locus are discarded. In some cases, reads may be underrepresented on paralogous genes that share significant sequence. The user should keep this in mind and adjust the parameters of the tool as needed.
 ```
 ~/<path to tools directory>/runTophat.sh
 ~/<path to directory containing files to be mapped>/
