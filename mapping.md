@@ -6,5 +6,6 @@ Next, tags from each file will be mapped to the mouse genome using Tophat as fol
 ~/<path to annotations>/Bowtie2Index/genome
 "-G ~/code/annotations/Genes/genes.gtf"
 ~/<path to filenames document>/filenames.txt
+~/<path to tools directory>/
 ```
 need serghei's help here to specify 4th argument
