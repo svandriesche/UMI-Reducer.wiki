@@ -37,4 +37,9 @@ Finally, the mapped reads for each sample must be moved into a new directory out
 ```
 mv */mapped/*bam <path to new directory>/new_directory
 ```
-where ```new_directory``` is the name of the directory you have just created.
+where ```new_directory``` is the name of the directory you have just created. Merged files will have a name like filename_barcode.bam. In the case where there were fewer than 1M reads in a sample (ie there was nothing merged), the name will be mapped_filename_barcode.bam. Example:
+```
+mapped_SJV040_ATCG.bam  mapped_SJV040_GATC.bam  SJV040_AGCT.bam
+mapped_SJV040_CGAT.bam  mapped_SJV040_GCTA.bam  SJV040_TCGA.bam
+mapped_SJV040_CTAG.bam  mapped_SJV040_TAGC.bam
+```
