@@ -4,7 +4,7 @@ Before collapsing duplicates, create a file specifying the filenames of the samp
 ```
 ~/<path to tools directory>/runCollapsePCRduplicates.sh
 ~/<path to file with sample names>/bam_filenames.txt
-~/<path to directory containing files to be collapsed>/
+~/<path to directory containing files to be collapsed>/merged_mapped/
 ~/<path directory where results will be housed>/collapsed/
 ```
-where 
+Again, when using this tool the directory "collapsed" is not created ahead of time, just specified in the arguments.
