@@ -17,7 +17,7 @@ where ```<path to...>``` indicates the user's directory paths (for new users, no
 
 Next, separate the split fastq files that correspond to barcodes actually used in the experiment (ie the ones we want to keep) into a separate directory. First, sort the fastq files according to size using ```ls -lS```. This should bring the desired files to the top. Next, create a directory to house these files (ideally, outside of the splitFastq directory). Finally, from within the splitFastq directory, move the files as follows:
 ```
-mv *ATCG.fastq *GATC.fastq ~/<path to new directory>/
+mv *ATCG.fastq *GATC.fastq ~/<path to new directory>/keepers/
 ```
-(note this is an example for two files named sequencing_file_ATCG.fastq and sequencing_file_GATC.fastq. For new users, also note that we did not have to specify the filepaths for the fastq files because we executed the mv (move) command from within the directory containing the files)
+(note this is an example for two files named sequencing_file_ATCG.fastq and sequencing_file_GATC.fastq. For new users, also note that we did not have to specify the filepaths for the fastq files because we executed the mv (move) command from within the directory containing the files). After executing this command, all desired files should end up in the new directory called "keepers".
 
