@@ -23,8 +23,8 @@ The reads from each sample file are split into batches of 1 million reads prior 
 This is what the contents of a sample directory should look like after mapping, where there are 4 groups of 1M reads that were mapped: ```0_mapped.bam, 1_mapped.bam, 2_mapped.bam, and 3_mapped.bam``` and which now must be merged.
 To merge the mapped reads for all samples simultaneously use the mergeBam.sh tool as follows:
 ```
-~/<path to tools directory/mergeBam.sh
-~/<path to Tophat directory/
+~/<path to tools directory>/mergeBam.sh
+~/<path to Tophat directory>/
 ```
 Note that you MUST BE IN THE TOPHAT DIRECTORY to run this tool. After running this tool, you will see new directories called "mapped" and "unmapped" within each sample directory, like this:
 ```
@@ -33,4 +33,8 @@ Note that you MUST BE IN THE TOPHAT DIRECTORY to run this tool. After running th
 2.sh  m.txt                 SJV040_AGCT_1_2.fastq  tophat_out_2
 3.sh  nr.txt                SJV040_AGCT_1_3.fastq  tophat_out_3
 ```
-
+Finally, the mapped reads for each sample must be moved into a new directory outside of the Tophat directory. First, create the new directory, then return to the Tophat directory and run the following command from within the Tophat directory:
+```
+mv */mapped/*bam <path to new directory>/new_directory
+```
+where ```new_directory``` is the name of the directory you have just created.
