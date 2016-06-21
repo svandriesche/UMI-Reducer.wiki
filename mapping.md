@@ -1,11 +1,11 @@
 Next, tags from each file will be mapped to the mouse genome using Tophat as follows below. Note that reads that map to more than one locus are discarded. In some cases, reads may be underrepresented on paralogous genes that share significant sequence. The user should keep this in mind and adjust the parameters of the tool as needed.
 ```
 ~/<path to tools directory>/runTophat.sh
-~/<path to directory containing files to be mapped>/
+~/<path to directory containing files to be mapped>/keepers/
 ~/<path to directory where mapped files will be housed>/Tophat/
 ~/<path to annotations>/Bowtie2Index/genome
 "-G ~/code/annotations/Genes/genes.gtf"
-~/<path to filenames document>/filenames.txt
+~/<path to filenames document>/fastq_filenames.txt
 ~/<path to tools directory>/
 ```
 need serghei's help here to specify 4th argument
@@ -24,7 +24,7 @@ This is what the contents of a sample directory should look like after mapping, 
 To merge the mapped reads for all samples simultaneously use the mergeBam.sh tool as follows:
 ```
 ~/<path to tools directory>/mergeBam.sh
-~/<path to Tophat directory>/
+~/<path to Tophat directory>/Tophat/
 ```
 Note that you MUST BE IN THE TOPHAT DIRECTORY to run this tool. After running this tool, you will see new directories called "mapped" and "unmapped" within each sample directory, like this:
 ```
@@ -33,11 +33,11 @@ Note that you MUST BE IN THE TOPHAT DIRECTORY to run this tool. After running th
 2.sh  m.txt                 SJV040_AGCT_1_2.fastq  tophat_out_2
 3.sh  nr.txt                SJV040_AGCT_1_3.fastq  tophat_out_3
 ```
-Finally, the mapped reads for each sample must be moved into a new directory outside of the Tophat directory. First, create the new directory, then return to the Tophat directory and run the following command from within the Tophat directory:
+Finally, the mapped reads for each sample must be moved into a new directory outside of the Tophat directory. First, create the new directory (called "merged_mapped"), then return to the Tophat directory and run the following command from within the Tophat directory:
 ```
-mv */mapped/*bam <path to new directory>/new_directory
+mv */mapped/*bam <path to new directory>/merged_mapped
 ```
-where ```new_directory``` is the name of the directory you have just created. Merged files will have a name like filename_barcode.bam. In the case where there were fewer than 1M reads in a sample (ie there was nothing merged), the name will be mapped_filename_barcode.bam. Example:
+Merged files will have a name like filename_barcode.bam. In the case where there were fewer than 1M reads in a sample (ie there was nothing merged), the name will be mapped_filename_barcode.bam. Example:
 ```
 mapped_SJV040_ATCG.bam  mapped_SJV040_GATC.bam  SJV040_AGCT.bam
 mapped_SJV040_CGAT.bam  mapped_SJV040_GCTA.bam  SJV040_TCGA.bam
