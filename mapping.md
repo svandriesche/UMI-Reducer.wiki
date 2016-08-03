@@ -17,7 +17,6 @@ An example of running this tool is as follows:
 "-G ~/code/annotations/Genes/genes.gtf"
 /u/home/s/svandrie/SJV040/filenames.txt
 ~/code/SarahSeq/SarahSeq-master/
-
 ```
 Note that the directory "Tophat" does not need to be created ahead of time, but the file specifying the filenames (5th argument) does need to be created ahead of time. Do not include extensions in the filenames.
 
