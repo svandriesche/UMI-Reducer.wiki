@@ -35,7 +35,7 @@ In this case, there are 4 groups of 1M reads that were mapped: ```0_mapped.bam, 
 ~/code/SarahSeq/mergeBam.sh
 /u/home/s/svandrie/SJV040/Tophat/
 ```
-Note that you MUST BE IN THE TOPHAT DIRECTORY to run this tool. After running this tool, you will see new directories called "mapped" and "unmapped" within each sample directory, like this:
+Note that the only argument for this tool is the filepath to the Tophat directory. Also note that you MUST BE IN THE TOPHAT DIRECTORY to run this tool. After running this tool, you will see new directories called "mapped" and "unmapped" within each sample directory, like this:
 ```
 0.sh  mapped                SJV040_AGCT_1_0.fastq  tophat_out_0  unmapped
 1.sh  merge_SJV040_AGCT.sh  SJV040_AGCT_1_1.fastq  tophat_out_1
