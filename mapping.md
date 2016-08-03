@@ -10,7 +10,7 @@ e.g. "-G ~/scratch/Drosophila_melanogaster/UCSC/dm3/Annotation/Genes/genes.gtf"
 ```
 An example of running this tool is as follows:
 ```
-~/code/SarahSeq/SarahSeq-master/runTophat.sh 
+~/code/SarahSeq/runTophat.sh 
 /u/home/s/svandrie/SJV040/keepers/ 
 /u/home/s/svandrie/SJV040/Tophat/ 
 ~/code/annotations/Bowtie2Index/genome 
@@ -31,10 +31,10 @@ The reads from each sample file are split into batches of 1 million reads prior 
 1.sh            3.sh            SJV040_AGCT_1_2.fastq
 1_unmapped.bam  3_unmapped.bam  SJV040_AGCT_1_3.fastq 
 ```
-In this case, there are 4 groups of 1M reads that were mapped: ```0_mapped.bam, 1_mapped.bam, 2_mapped.bam, and 3_mapped.bam``` and these must now must be merged. To merge the mapped reads for all samples simultaneously use the mergeBam.sh tool as follows:
+In this case, there are 4 groups of 1M reads that were mapped: ```0_mapped.bam, 1_mapped.bam, 2_mapped.bam, and 3_mapped.bam``` and these must now must be merged. To merge the mapped reads for all samples simultaneously use the mergeBam.sh tool for example as follows:
 ```
-~/<path to tools directory>/mergeBam.sh
-~/<path to Tophat directory>/Tophat/
+~/code/SarahSeq/mergeBam.sh
+/u/home/s/svandrie/SJV040/Tophat/
 ```
 Note that you MUST BE IN THE TOPHAT DIRECTORY to run this tool. After running this tool, you will see new directories called "mapped" and "unmapped" within each sample directory, like this:
 ```
