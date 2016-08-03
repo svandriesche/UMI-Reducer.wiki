@@ -13,4 +13,28 @@ Here is an example of running this tool:
 /u/home/s/svandrie/SJV040/Merged_mapped/
 /u/home/s/svandrie/SJV040/Collapsed/
 ```
-Again, when using this tool the directory "collapsed" is not created ahead of time, just specified in the arguments.
+Again, when using this tool the directory "collapsed" is not created ahead of time, just specified in the arguments. The output from this tool will look something like this:
+```
+drwxr-xr-x 2 svandrie kmartin 4096 Aug  3 10:42 mapped_SJV040_ATCG
+drwxr-xr-x 2 svandrie kmartin 4096 Aug  3 10:42 mapped_SJV040_CGAT
+drwxr-xr-x 2 svandrie kmartin 4096 Aug  3 10:42 mapped_SJV040_CTAG
+drwxr-xr-x 2 svandrie kmartin 4096 Aug  3 10:42 mapped_SJV040_GATC
+drwxr-xr-x 2 svandrie kmartin 4096 Aug  3 10:42 mapped_SJV040_GCTA
+drwxr-xr-x 2 svandrie kmartin 4096 Aug  3 10:42 mapped_SJV040_TAGC
+-rwxr-xr-x 1 svandrie kmartin   78 Jun 30 14:53 myFuncFastWrapper.sh
+-rwxr-xr-x 1 svandrie kmartin  540 Jun 30 14:53 myFunc.sh
+-rw-r--r-- 1 svandrie kmartin    0 Jun 30 14:54 sarahSeq.e136854.1
+-rw-r--r-- 1 svandrie kmartin    0 Jun 30 14:54 sarahSeq.e136854.2
+-rw-r--r-- 1 svandrie kmartin    0 Jun 30 14:54 sarahSeq.e136854.3
+-rw-r--r-- 1 svandrie kmartin    0 Jun 30 14:54 sarahSeq.e136854.4
+```
+where ```mapped_SJV040_ATCG``` etc are directories for each sample (if the sample contains more than 1M reads, the name would just be SJV040_ATCG). Within a sample directory, you will see the following files:
+```
+-rw-r--r-- 1 svandrie kmartin  300346 Aug  2 12:52 mapped_SJV040_ATCG_PCRDuplicatesCollapsed.bam
+-rw-r--r-- 1 svandrie kmartin     285 Aug  2 12:52 mapped_SJV040_ATCG_PCRDuplicatesCollapsed.number_of_reads_stat
+-rw-r--r-- 1 svandrie kmartin   22487 Aug  2 12:52 mapped_SJV040_ATCG_PCRDuplicatesCollapsed.readLengthMultiMappedReadsRemoved.png
+-rw-r--r-- 1 svandrie kmartin   22828 Aug  2 12:52 mapped_SJV040_ATCG_PCRDuplicatesCollapsed.readLengthPCRDuplicatesCollapsed.png
+-rw-r--r-- 1 svandrie kmartin 1345792 Aug  2 12:52 mapped_SJV040_ATCG_PCRDuplicatesCollapsed_sort.bam.bai
+-rwxr-xr-x 1 svandrie kmartin     884 Jun 30 14:53 run_mapped_SJV040_ATCG.sh
+```
+The files with extension .png are histograms showing length distribution of mapped reads before and after collapsing duplicates. These should be exported for viewing. The file with the extension .number_of_reads_stat is a text file that tallies the number of reads surviving each filtering point of the pipeline. This should always be examined to make sure there are no problems. The file with the extension .bam (and its companion .bam.bai) are the result files that can be exported to the IGV browser for viewing mapped reads on the genome and can be inputted to the Genome Profiler tool for annotation.
