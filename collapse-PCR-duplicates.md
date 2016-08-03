@@ -3,9 +3,12 @@ Every sequencing library contains duplicate reads. While many duplicates arise d
 Before collapsing duplicates, create a file specifying the filenames of the samples to be collapsed (write the sample names without extensions). The tool ```runCollapsePCRduplicates.sh``` requires the following arguments:
 ```
 [1] - File with sample names
-[2] - Directory with bam files
+[2] - Directory with bam files to be collapsed
 [3] - Result directory. Bam files with collapsed PCR duplicates are saved here
 ```
+Here is an example of running this tool:
+```
+
 ~/<path to tools directory>/runCollapsePCRduplicates.sh
 ~/<path to file with sample names>/bam_filenames.txt
 ~/<path to directory containing files to be collapsed>/merged_mapped/
