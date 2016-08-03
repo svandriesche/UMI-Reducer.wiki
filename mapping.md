@@ -1,14 +1,25 @@
-Next, tags from each file will be mapped to the mouse genome using Tophat as follows below. Note that reads that map to more than one locus are discarded. In some cases, reads may be underrepresented on paralogous genes that share significant sequence. The user should keep this in mind and adjust the parameters of the tool as needed.
+Next, tags from each file will be mapped to the mouse genome using Tophat. Note that reads that map to more than one locus are discarded. In some cases, reads may be underrepresented on paralogous genes that share significant sequence. The user should keep this in mind and adjust the parameters of the tool as needed. The six arguments required for the tool runTophat.sh are as follows:
 ```
-~/<path to tools directory>/runTophat.sh
-~/<path to directory containing files to be mapped>/keepers/
-~/<path to directory where mapped files will be housed>/Tophat/
-~/<path to annotations>/Bowtie2Index/genome
+1 <fastq_dir>  - directory with  fastq files to be mapped
+2 <wdir> - working directory - directory where results from mapping will be saved. for each sample a separate directory will be created
+3 <bowtie2_index> - location of bowtie2 index, e.g. for human /u/home/eeskin/serghei/Homo_sapiens/UCSC/hg19/Sequence/Bowtie2Index/genome for Drosophila_melanogaster ~/scratch/Drosophila_melanogaster/UCSC/dm3/Sequence/Bowtie2Index/genome
+4 tophat options if more then 2 arguments in the " :::::: 
+e.g. "-G ~/scratch/Drosophila_melanogaster/UCSC/dm3/Annotation/Genes/genes.gtf"
+5 - file with the fastq names
+6 - directory where the runTophat.sh script is stored
+```
+An example of running this tool is as follows:
+```
+~/code/SarahSeq/SarahSeq-master/runTophat.sh 
+/u/home/s/svandrie/SJV040/keepers/ 
+/u/home/s/svandrie/SJV040/Tophat/ 
+~/code/annotations/Bowtie2Index/genome 
 "-G ~/code/annotations/Genes/genes.gtf"
-~/<path to filenames document>/fastq_filenames.txt
-~/<path to tools directory>/
+/u/home/s/svandrie/SJV040/filenames.txt
+~/code/SarahSeq/SarahSeq-master/
+
 ```
-need serghei's help here to specify 4th argument
+Note that the directory "Tophat" does not need to be created ahead of time, but the file specifying the filenames (5th argument) does need to be created ahead of time. Do not include extensions in the filenames.
 
 The reads from each sample file are split into batches of 1 million reads prior to mapping, in order to facilitate the jobs. When mapping is complete, the batches of 1M reads for each sample must be merged back together. If you look in the Tophat directory after successful mapping, you will see a subdirectory for each sample, and within these you will see .bam files for each group of 1M mapped reads. For example:
 ```
@@ -20,8 +31,7 @@ The reads from each sample file are split into batches of 1 million reads prior 
 1.sh            3.sh            SJV040_AGCT_1_2.fastq
 1_unmapped.bam  3_unmapped.bam  SJV040_AGCT_1_3.fastq 
 ```
-This is what the contents of a sample directory should look like after mapping, where there are 4 groups of 1M reads that were mapped: ```0_mapped.bam, 1_mapped.bam, 2_mapped.bam, and 3_mapped.bam``` and which now must be merged.
-To merge the mapped reads for all samples simultaneously use the mergeBam.sh tool as follows:
+In this case, there are 4 groups of 1M reads that were mapped: ```0_mapped.bam, 1_mapped.bam, 2_mapped.bam, and 3_mapped.bam``` and these must now must be merged. To merge the mapped reads for all samples simultaneously use the mergeBam.sh tool as follows:
 ```
 ~/<path to tools directory>/mergeBam.sh
 ~/<path to Tophat directory>/Tophat/
