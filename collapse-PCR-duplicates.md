@@ -8,10 +8,9 @@ Before collapsing duplicates, create a file specifying the filenames of the samp
 ```
 Here is an example of running this tool:
 ```
-
-~/<path to tools directory>/runCollapsePCRduplicates.sh
-~/<path to file with sample names>/bam_filenames.txt
-~/<path to directory containing files to be collapsed>/merged_mapped/
-~/<path directory where results will be housed>/collapsed/
+~/code/SarahSeq/runCollapsePCRduplicates.sh 
+/u/home/s/svandrie/SJV040/bam_filenames.txt
+/u/home/s/svandrie/SJV040/Merged_mapped/
+/u/home/s/svandrie/SJV040/Collapsed/
 ```
 Again, when using this tool the directory "collapsed" is not created ahead of time, just specified in the arguments.
