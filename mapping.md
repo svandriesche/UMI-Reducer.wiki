@@ -1,12 +1,12 @@
 Next, tags from each file will be mapped to the mouse genome using Tophat. Note that reads that map to more than one locus are discarded. In some cases, reads may be underrepresented on paralogous genes that share significant sequence. The user should keep this in mind and adjust the parameters of the tool as needed. The six arguments required for the tool runTophat.sh are as follows:
 ```
-1 <fastq_dir>  - directory with  fastq files to be mapped
-2 <wdir> - working directory - directory where results from mapping will be saved. for each sample a separate directory will be created
-3 <bowtie2_index> - location of bowtie2 index, e.g. for human /u/home/eeskin/serghei/Homo_sapiens/UCSC/hg19/Sequence/Bowtie2Index/genome for Drosophila_melanogaster ~/scratch/Drosophila_melanogaster/UCSC/dm3/Sequence/Bowtie2Index/genome
-4 tophat options if more then 2 arguments in the " :::::: 
+[1] - <fastq_dir>  - directory with  fastq files to be mapped
+[2] - <wdir> - working directory - directory where results from mapping will be saved. for each sample a separate directory will be created
+[3] - <bowtie2_index> - location of bowtie2 index, e.g. for human /u/home/eeskin/serghei/Homo_sapiens/UCSC/hg19/Sequence/Bowtie2Index/genome for Drosophila_melanogaster ~/scratch/Drosophila_melanogaster/UCSC/dm3/Sequence/Bowtie2Index/genome
+[4] - tophat options if more then 2 arguments in the " :::::: 
 e.g. "-G ~/scratch/Drosophila_melanogaster/UCSC/dm3/Annotation/Genes/genes.gtf"
-5 - file with the fastq names
-6 - directory where the runTophat.sh script is stored
+[5] - file with the fastq names
+[6] - directory where the runTophat.sh script is stored
 ```
 An example of running this tool is as follows:
 ```
