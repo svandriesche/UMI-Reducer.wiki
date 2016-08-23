@@ -26,7 +26,7 @@ where "splitFastq" is a directory that will be created by the tool to house the 
 -rw-r--r-- 1 svandrie kmartin   48480 Jun 20 15:54 SJV040_AACC.fastq
 -rw-r--r-- 1 svandrie kmartin   40787 Jun 20 15:54 SJV040_AACG.fastq
 ```
-Note that this tool outputs all possible barcode combinations, whether or not they were actually used in the experiment. This allows the user to estimate the rate of conversion of an expected barcode (one used in the experiment) to an unexpected barcode (one not used in the experiment) due to error in reverse transcription, PCR, and/or sequencing. This rate should be quite low.
+Note that this tool outputs all possible barcode combinations, whether or not they were actually used in the experiment. This allows the user to estimate the rate of conversion of an expected barcode (one used in the experiment) to an unexpected barcode (one not used in the experiment) due to error in reverse transcription, PCR, and/or sequencing. This rate should be quite low. The output directory will also contain a subdirectory called nReadsStat which contains a .csv file listing, for each barcode, the number of total reads, the number of "good" reads (ie that contain 3' linker) and the number of "bad" reads (ie that do not contain 3' linker).
 
 Next, separate the split fastq files that correspond to barcodes actually used in the experiment (ie the ones we want to keep) into a separate directory. First, sort the fastq files according to size using ```ls -lS```. This should bring the desired files to the top. Next, create a directory to house these files (ideally, outside of the splitFastq directory). Finally, from within the splitFastq directory, move the files as follows:
 ```
