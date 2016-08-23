@@ -3,7 +3,7 @@ The genome profiler tool annotates each read to genomic region (eg coding sequen
 [1] directory with .bam files to be annotated
 [2] output directory
 ```
-An example of running this tool is as follows:
+Here is an example of running this tool:
 ```
 ~/code/SarahSeq/SarahSeq-master/runGprofile.sh
 /u/home/s/svandrie/SJV040/collapsedBam/
