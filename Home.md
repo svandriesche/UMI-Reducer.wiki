@@ -11,3 +11,4 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 ######[mapping] (https://github.com/svandriesche/UMI-Reducer/wiki/mapping)
 ######[collapse PCR duplicates] (https://github.com/svandriesche/UMI-Reducer/wiki/collapse-PCR-duplicates)
 
+
