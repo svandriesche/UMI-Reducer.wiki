@@ -1,8 +1,1 @@
-text here
-
-```
-run.sh
-```
-
-
-this is the `dir`
+UMI reducer is a pipeline that starts with raw sequencing data and outputs 
