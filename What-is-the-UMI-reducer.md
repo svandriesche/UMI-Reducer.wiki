@@ -6,4 +6,7 @@ The UMI reducer pipeline was designed for use with primer schemes originating fr
 ```
 NNNNNNNXXXXDDD-tag-linker
 ```
-where the "tag" refers to the RNA fragment, eg ribosome footprint, that was ligated to linker seuqences. 11nt preceed the tag, consisting of a 7nt UMI ```NNNNNNN```, followed by a 4nt barcode ```XXXX``` that identifies individual samples in a pool, followed by three degenerate bases ```DDD``` designed to reduce ligation bias. The pipeline assumes a 3' linker sequence of 5'-GTGTCAGTCACTTCCAGCGG-3'.
+where the "tag" refers to the RNA fragment, eg ribosome footprint, that was ligated to linker seuqences. 11nt preceed the tag, consisting of a 7nt UMI ```NNNNNNN```, followed by a 4nt barcode ```XXXX``` that identifies individual samples in a pool, followed by three degenerate bases ```DDD``` designed to reduce ligation bias. The pipeline assumes a 3' linker sequence of:
+```
+ 5'-GTGTCAGTCACTTCCAGCGG-3'
+```
