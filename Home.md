@@ -8,7 +8,7 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 
 ######[What is UMI-Reducer?] (https://github.com/svandriesche/UMI-Reducer/wiki/What-is-the-UMI-reducer)
 ######[extractTags tool] (https://github.com/svandriesche/UMI-Reducer/wiki/extractTags-tool)
-######[mapping] (https://github.com/svandriesche/UMI-Reducer/wiki/mapping)
+######[map reads to genome] (https://github.com/svandriesche/UMI-Reducer/wiki/map-reads-to-genome)
 ######[collapse PCR duplicates] (https://github.com/svandriesche/UMI-Reducer/wiki/collapse-PCR-duplicates)
 ######[annotate reads using Genome Profiler] (https://github.com/svandriesche/UMI-Reducer/wiki/Annotate-reads-using-Genome-Profiler)
 
