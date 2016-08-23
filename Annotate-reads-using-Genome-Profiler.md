@@ -28,7 +28,7 @@ drwxr-xr-x 2 svandrie kmartin    4096 Aug 22 14:34 perGeneSummary
 -rw-r--r-- 1 svandrie kmartin   89204 Aug 22 14:34 SJV040_AGCT_PCRDuplicatesCollapsed_sort.15.genomicFeature
 -rw-r--r-- 1 svandrie kmartin   81586 Aug 22 14:34 SJV040_AGCT_PCRDuplicatesCollapsed_sort.16.genomicFeature
 ```
-The files (eg ```SJV040_AGCT_PCRDuplicatesCollapsed_sort.10.genomicFeature```) contain the annotations for each individual read (with a separate file for each chromosome). The subdirectory ```perGeneSummary``` contains the following:
+The files (eg ```SJV040_AGCT_PCRDuplicatesCollapsed_sort.10.genomicFeature```) contain the annotation for each individual read (with a separate file for each chromosome). The subdirectory ```perGeneSummary``` contains the following:
 
 ```
 -rw-r--r-- 1 svandrie kmartin  4565 Aug 22 14:34 SJV040_AGCT_PCRDuplicatesCollapsed_sort.10.perGeneSummary
