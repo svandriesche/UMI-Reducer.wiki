@@ -10,5 +10,5 @@ We assume you have a basic knowledge of sequence analysis and of Unix-based oper
 ######[extractTags tool] (https://github.com/svandriesche/UMI-Reducer/wiki/extractTags-tool)
 ######[mapping] (https://github.com/svandriesche/UMI-Reducer/wiki/mapping)
 ######[collapse PCR duplicates] (https://github.com/svandriesche/UMI-Reducer/wiki/collapse-PCR-duplicates)
-
+######[annotate reads using Genome Profiler] (https://github.com/svandriesche/UMI-Reducer/wiki/Annotate-reads-using-Genome-Profiler)
 
