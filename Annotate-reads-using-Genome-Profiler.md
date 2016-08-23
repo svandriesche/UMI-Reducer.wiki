@@ -1,16 +1,16 @@
 The genome profiler tool annotates each read to genomic region (eg coding sequence, 5'UTR, 3'UTR, intron, intergenic, etc) and outputs this information on two levels: the number of reads annotated to each region across the entire sample, and the number of reads annotated to each region for each gene. (Note that a single representative metatranscript is used for each gene, consisting of all annotated exons.) Finally, this tool also outputs annotation for each individual read in the sample (it does not report mapping coordinates for each read, but this information is present in the .bam file). The arguments for the tool ```runGprofile.sh``` are as follows:
 ```
-[1] dir with bams
-[2] outDir
+[1] directory with .bam files to be annotated
+[2] output directory
 ```
 An example of running this tool is as follows:
 ```
 ~/code/SarahSeq/SarahSeq-master/runGprofile.sh
 /u/home/s/svandrie/SJV040/collapsedBam/
-/u/home/s/svandrie/SJV040//Gprofile/
+/u/home/s/svandrie/SJV040/Gprofile/
 ```
 
-The output from this tool should look like this:
+Again, the output directory needs to be specified but not created ahead of time. The output from this tool should look like this:
 ```
 -rw-r--r-- 1 svandrie kmartin    196 Aug 22 14:34 SJV040_AGCT_PCRDuplicatesCollapsed_sort.csv
 -rw-r--r-- 1 svandrie kmartin 132588 Aug 22 14:34 SJV040_AGCT_PCRDuplicatesCollapsed_sort__multiMappedReads.reads
