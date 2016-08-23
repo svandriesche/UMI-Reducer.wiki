@@ -2,7 +2,7 @@ Every sequencing library contains duplicate reads. While many duplicates arise d
 
 UMI reducer is a pipeline that starts with raw sequencing data and outputs mapped, collapsed reads. The pipeline then annotates reads to genomic regions (eg coding sequence, 5'UTR, 3'UTR, intron, intergenic, etc) and counts the number of reads in each genomic region for each gene. For example, in a ribosome profiling library, a user can obtain the total number of coding sequence reads for each gene. The pipeline also outputs statistics about the number of reads passing each filtering step, as well as histograms of read length distributions.
 
-The UMI reducer pipeline was designed for use with primer schemes originating from Robert Darnell's lab at the Rockefeller University. It assumes a read structure as follows:
+The UMI reducer pipeline was designed for use with primers originating from Robert Darnell's lab at the Rockefeller University. It assumes a read structure as follows:
 ```
 NNNNNNNXXXXDDD-tag-linker
 ```
